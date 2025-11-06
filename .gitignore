@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+env/
+
+# Database
+*.sqlite3
+
+# Sensitive information (if not using env variables)
+# settings_local.py
+# .env
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Python bytecode
+__pycache__/
+*.pyc
